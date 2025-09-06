@@ -1,0 +1,15 @@
+
+@tailwind base; @tailwind components; @tailwind utilities;
+.btn{ @apply px-4 py-2 rounded-2xl font-semibold transition-transform active:scale-95 }
+.btn-primary{ @apply bg-raspberry-500 text-white }
+.btn-ghost{ @apply bg-card text-white/90 }
+.card{ @apply bg-card rounded-2xl p-3 }
+.input{ @apply bg-white/5 border border-white/10 rounded-2xl px-4 py-3 text-white outline-none }
+.hud-fixed{ position: sticky; top: 12px; z-index: 40 }
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(1440deg); } /* 4 оборота */
+}
+.animate-spin-slow {
+  animation: spin-slow 3s ease-out;
+}
